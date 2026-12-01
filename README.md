@@ -32,7 +32,7 @@ field-dossier/
 ## Install (Qwen Code)
 
 ```bash
-git clone <this-repo-url> field-dossier
+git clone https://github.com/Hackmain/field-dossier.git
 qwen extensions link ./field-dossier
 ```
 
