@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" width="160" alt="Field Dossier logo" />
+</p>
+
 # Field Dossier — Editorial Web Design skill
 
 A Qwen Code skill that teaches agents to build websites that **don't look AI-generated**.
@@ -16,9 +20,18 @@ field-dossier/
 ├── skills/field-dossier/
 │   ├── SKILL.md                      # the technique: banned defaults, 8 steps, verification checklist
 │   └── references/design-system.md   # complete worked system: light/dark tokens + component CSS
+├── assets/                           # logo + listing previews (light & night editions)
 ├── LICENSE                           # MIT
 └── README.md
 ```
+
+## Preview
+
+The reference system in production — paper edition and night edition:
+
+| Paper edition | Night edition |
+| --- | --- |
+| ![Paper edition](assets/preview-light.png) | ![Night edition](assets/preview-dark.png) |
 
 - **SKILL.md** — the generic method. Pick a subject-rooted document metaphor (dossier, ledger,
   field guide, broadsheet, lab notebook…), derive a semantic palette, use a serif/sans/mono
